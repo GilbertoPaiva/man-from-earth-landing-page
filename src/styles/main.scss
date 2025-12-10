@@ -7,6 +7,11 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+html {
+    scroll-padding-top: 80px; 
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: variaveis.$corDeFundo;
     color: variaveis.$corTextoPrincipal;
@@ -101,7 +106,7 @@ body {
 @import 'hero';
 @import 'synopsis';
 @import 'characters';
-@import 'gallery';
+@import 'themes';
 @import 'trailer';
 @import 'awards';
 @import 'where-to-watch';

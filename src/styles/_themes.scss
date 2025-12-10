@@ -1,0 +1,66 @@
+@use 'variaveis';
+
+.themes {
+    padding: 80px 20px;
+
+    @media (max-width: variaveis.$mobile) {
+        padding: 40px 20px;
+    }
+
+    .title {
+        text-align: center;
+        margin-bottom: 48px;
+    }
+
+    &__list {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+        list-style: none;
+
+        @media (max-width: variaveis.$tablet) {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        @media (max-width: variaveis.$mobile) {
+            grid-template-columns: 1fr;
+        }
+
+        &__item {
+            text-align: center;
+            padding: 32px 24px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+
+            &:hover {
+                transform: translateY(-5px);
+                background-color: rgba(255, 255, 255, 0.08);
+            }
+
+            &__icon {
+                margin-bottom: 20px;
+
+                img {
+                    width: 100px;
+                    height: 100px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                }
+            }
+
+            .title--small {
+                margin-bottom: 12px;
+                font-size: 22px;
+            }
+
+            .text {
+                color: variaveis.$corTextoSecundario;
+                line-height: 1.6;
+            }
+        }
+    }
+}

@@ -37,3 +37,5 @@ yarn-error.log*
 .cache/
 .tmp/
 .temp/
+
+src/images/README.md

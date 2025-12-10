@@ -9,39 +9,41 @@
 
     .title {
         text-align: center;
-        margin-bottom: 48px;
+        margin-bottom: 32px;
     }
 
-    &__list {
-        max-width: 1000px;
+    &__container {
+        max-width: 600px;
         margin: 0 auto;
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 32px;
-        list-style: none;
+        text-align: center;
+    }
 
-        @media (max-width: variaveis.$tablet) {
-            grid-template-columns: repeat(2, 1fr);
+    &__description {
+        margin-bottom: 32px;
+        color: variaveis.$corTextoSecundario;
+    }
+
+    &__link {
+        display: inline-block;
+        text-decoration: none;
+        transition: transform 0.3s ease;
+
+        &:hover {
+            transform: scale(1.05);
         }
 
-        @media (max-width: variaveis.$mobile) {
-            grid-template-columns: 1fr;
+        img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.3);
         }
 
-        &__item {
-            img {
-                width: 100%;
-                border-radius: 8px;
-                background-color: rgba(255, 255, 255, 0.1);
-                padding: 16px;
-                transition: transform 0.3s ease, background-color 0.3s ease;
-                cursor: pointer;
-
-                &:hover {
-                    transform: scale(1.05);
-                    background-color: rgba(255, 255, 255, 0.15);
-                }
-            }
+        .button {
+            display: block;
+            margin: 0 auto;
+            max-width: 250px;
         }
     }
 }

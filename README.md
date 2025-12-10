@@ -2,7 +2,7 @@
 
 Landing page desenvolvida para o filme "O Homem da Terra", uma obra de ficção científica que questiona história, ciência e fé através de uma narrativa envolvente.
 
-![The Man from Earth](https://via.placeholder.com/800x400/1a1a2e/ffffff?text=O+Homem+da+Terra+-+Landing+Page)
+![The Man from Earth](https://placehold.co/800x400/1a1a2e/ffffff?text=O+Homem+da+Terra+-+Landing+Page)
 
 ## 📋 Sobre o Projeto
 
@@ -129,7 +129,7 @@ O projeto é totalmente responsivo, com breakpoints para:
 
 ## 🖼️ Imagens Placeholder
 
-Atualmente o projeto utiliza imagens placeholder via `via.placeholder.com`. Para substituir por imagens reais:
+Atualmente o projeto utiliza imagens placeholder via `placehold.co`. Para substituir por imagens reais:
 
 1. Adicione as imagens em `src/images/` nas respectivas pastas
 2. Mantenha as proporções indicadas no arquivo `src/images/README.md`
