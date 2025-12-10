@@ -1,0 +1,93 @@
+@use 'variaveis';
+
+.characters {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    @media (max-width: variaveis.$mobile) {
+        padding: 40px 20px;
+    }
+
+    .title {
+        text-align: center;
+        margin-bottom: 48px;
+    }
+
+    &__tabs {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin-bottom: 48px;
+        flex-wrap: wrap;
+
+        &__button {
+            padding: 12px 24px;
+            background-color: transparent;
+            color: variaveis.$corTextoSecundario;
+            border: 1px solid variaveis.$corTextoSecundario;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+
+            @media (max-width: variaveis.$mobile) {
+                padding: 8px 16px;
+                font-size: 14px;
+            }
+
+            &:hover {
+                color: variaveis.$corTextoPrincipal;
+                border-color: variaveis.$corTextoPrincipal;
+            }
+
+            &--is-active {
+                background-color: variaveis.$corDeFundoBotaoPrimario;
+                color: variaveis.$corTextoPrincipal;
+                border-color: variaveis.$corDeFundoBotaoPrimario;
+            }
+        }
+    }
+
+    &__content {
+        display: none;
+        grid-template-columns: 1fr 2fr;
+        gap: 48px;
+        align-items: center;
+        animation: fadeIn 0.5s ease;
+
+        @media (max-width: variaveis.$tablet) {
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+
+        &--is-active {
+            display: grid;
+        }
+
+        &__image {
+            img {
+                width: 100%;
+                border-radius: 8px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            }
+        }
+
+        &__info {
+            .title--small {
+                margin-bottom: 20px;
+            }
+        }
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

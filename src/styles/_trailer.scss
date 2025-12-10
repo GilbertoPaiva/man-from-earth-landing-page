@@ -1,0 +1,38 @@
+@use 'variaveis';
+
+.trailer {
+    padding: 80px 20px;
+
+    @media (max-width: variaveis.$mobile) {
+        padding: 40px 20px;
+    }
+
+    &__container {
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .title {
+        text-align: center;
+        margin-bottom: 48px;
+    }
+
+    &__video {
+        position: relative;
+        width: 100%;
+        padding-bottom: 56.25%; // 16:9 aspect ratio
+        background-color: #000;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+        img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+}

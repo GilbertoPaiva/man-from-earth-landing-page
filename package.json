@@ -1,0 +1,36 @@
+{
+  "name": "landing-page-homem-da-terra",
+  "version": "1.0.0",
+  "description": "Landing page do filme O Homem da Terra (The Man from Earth)",
+  "main": "index.js",
+  "scripts": {
+    "dev": "gulp watch",
+    "build": "gulp",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GilbertoPaiva/landing-page-homem-da-terra.git"
+  },
+  "keywords": [
+    "landing-page",
+    "filme",
+    "the-man-from-earth",
+    "gulp",
+    "sass"
+  ],
+  "author": "Gilberto Paiva",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/GilbertoPaiva/landing-page-homem-da-terra/issues"
+  },
+  "homepage": "https://github.com/GilbertoPaiva/landing-page-homem-da-terra#readme",
+  "devDependencies": {
+    "gulp": "^4.0.2",
+    "gulp-imagemin": "^7.1.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-uglify": "^3.0.2",
+    "sass": "^1.94.2"
+  }
+}

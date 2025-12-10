@@ -1,0 +1,109 @@
+@use 'variaveis';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: variaveis.$corDeFundo;
+    color: variaveis.$corTextoPrincipal;
+}
+
+@mixin text($fontSize: 16px) {
+    font-size: $fontSize;
+    line-height: $fontSize + 10px;
+    color: variaveis.$corTextoPrincipal;
+}
+
+@mixin title($fontSize: 40px) {
+    @include text($fontSize);
+    color: variaveis.$corTextoPrincipal;
+    font-weight: bold;
+}
+
+.text {
+    @include text(variaveis.$tamanhoTextoMedio);
+
+    &--big {
+        @include text(variaveis.$tamanhoTextoGrande);
+        color: variaveis.$corTextoSecundario;
+    }
+
+    &--small {
+        @include text(variaveis.$tamanhoTextoPequeno);
+        color: variaveis.$corTextoSecundario;
+    }
+}
+
+.title {
+    @include title(40px);
+
+    &--small {
+        @include title(28px);
+    }
+
+    &--big {
+        @include title(44px);
+    }
+}
+
+.link-text {
+    @include text(variaveis.$tamanhoTextoGrande);
+    color: variaveis.$corTextoPrincipal;
+    text-decoration: underline;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+    transition: all .3s ease;
+
+    &--primary {
+        background-color: variaveis.$corDeFundoBotaoPrimario;
+        color: variaveis.$corTextoPrincipal;
+
+        &:hover {
+            background-color: lighten(variaveis.$corDeFundoBotaoPrimario, 10%);
+        }
+    }
+
+    &--secondary {
+        background-color: variaveis.$corDeFundoBotaoSecundario;
+        color: variaveis.$corTextoPrincipal;
+
+        &:hover {
+            background-color: lighten(variaveis.$corDeFundoBotaoSecundario, 10%);
+        }
+    }
+
+    &--dark {
+        background-color: variaveis.$corDeFundoBotaoDark;
+        color: variaveis.$corTextoPrincipal;
+        border: 1px solid variaveis.$corTextoPrincipal;
+
+        &:hover {
+            background-color: variaveis.$corTextoPrincipal;
+            color: variaveis.$corDeFundoBotaoDark;
+        }
+    }
+}
+
+@import 'header';
+@import 'hero';
+@import 'synopsis';
+@import 'characters';
+@import 'gallery';
+@import 'trailer';
+@import 'awards';
+@import 'where-to-watch';
+@import 'faq';
+@import 'footer';

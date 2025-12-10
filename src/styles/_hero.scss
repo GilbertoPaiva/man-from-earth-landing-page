@@ -1,0 +1,74 @@
+@use 'variaveis';
+
+.hero {
+    padding: 100px 20px 80px;
+    text-align: center;
+    background: linear-gradient(to bottom, rgba(4, 7, 20, 0.8), rgba(4, 7, 20, 1)),
+                url('https://via.placeholder.com/1920x1080/1a1a2e/ffffff?text=Background+Hero');
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @media (max-width: variaveis.$mobile) {
+        padding: 60px 20px 40px;
+        min-height: 60vh;
+    }
+
+    &__content {
+        max-width: 800px;
+
+        &__branding {
+            margin-bottom: 32px;
+
+            img {
+                max-width: 400px;
+                width: 100%;
+
+                @media (max-width: variaveis.$mobile) {
+                    max-width: 280px;
+                }
+            }
+        }
+
+        .title--small {
+            margin-bottom: 24px;
+        }
+
+        .text {
+            margin-bottom: 32px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        &__info {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin: 32px 0;
+            flex-wrap: wrap;
+
+            @media (max-width: variaveis.$mobile) {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            &__item {
+                font-size: 14px;
+                color: variaveis.$corTextoSecundario;
+
+                strong {
+                    color: variaveis.$corTextoPrincipal;
+                }
+            }
+        }
+
+        .button {
+            margin-top: 24px;
+        }
+    }
+}

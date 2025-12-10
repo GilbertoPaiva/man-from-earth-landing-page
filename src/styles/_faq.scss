@@ -1,0 +1,79 @@
+@use 'variaveis';
+
+.faq {
+    padding: 80px 20px;
+    background-color: rgba(255, 255, 255, 0.02);
+
+    @media (max-width: variaveis.$mobile) {
+        padding: 40px 20px;
+    }
+
+    .title {
+        text-align: center;
+        margin-bottom: 48px;
+    }
+
+    &__questions {
+        max-width: 900px;
+        margin: 0 auto;
+        list-style: none;
+
+        &__item {
+            margin-bottom: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+            &__question {
+                padding: 24px;
+                font-size: 20px;
+                font-weight: bold;
+                color: variaveis.$corTextoPrincipal;
+                cursor: pointer;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                transition: color 0.3s ease;
+
+                @media (max-width: variaveis.$mobile) {
+                    padding: 16px;
+                    font-size: 16px;
+                }
+
+                &::after {
+                    content: '+';
+                    font-size: 32px;
+                    transition: transform 0.3s ease;
+                }
+
+                &:hover {
+                    color: variaveis.$corDeFundoBotaoPrimario;
+                }
+            }
+
+            &__answer {
+                height: 0;
+                overflow: hidden;
+                padding: 0 24px;
+                transition: height 0.3s ease, padding 0.3s ease;
+
+                @media (max-width: variaveis.$mobile) {
+                    padding: 0 16px;
+                }
+            }
+
+            &--is-open {
+                .faq__questions__item__question::after {
+                    transform: rotate(45deg);
+                }
+
+                .faq__questions__item__answer {
+                    height: auto;
+                    padding: 0 24px 24px;
+
+                    @media (max-width: variaveis.$mobile) {
+                        padding: 0 16px 16px;
+                    }
+                }
+            }
+        }
+    }
+}
